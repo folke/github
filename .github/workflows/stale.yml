@@ -12,18 +12,16 @@ jobs:
           operations-per-run: 300
           # default stale time
           days-before-stale: 30
-          days-before-close: 7
+          days-before-close: -1
           # never stale pull requests
           days-before-pr-stale: -1
           days-before-pr-close: -1
           # labels
           stale-issue-label: stale
-          close-issue-label: wontfix
           # exclude issues with certain labels
           exempt-issue-labels: pinned,wip,security,notice,notstale
           exempt-pr-labels: notstale
           # never stale issues attached to a milestone
           # exempt-all-milestones: true
-          stale-issue-message: "This issue is stale because it has been open 30 days with no activity. Remove stale label or comment or this will be closed in 7 days."
+          stale-issue-message: "This issue is stale because it has been open 30 days with no activity. Comment or remove the stale label to mark it as active again."
           stale-pr-message: "This PR is stale because it has been open 30 days with no activity."
-          close-issue-message: "This issue was closed because it has been stalled for 7 days with no activity."
